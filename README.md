@@ -30,12 +30,14 @@ From which the governing principle: **never ask a non-specialist to judge the sc
 | Writing the plain layer | The so-what ladder, analogy discipline, sentence mechanics |
 | Writing the specification layer | Match the complexity of the subject — precision as the authority signal rather than density |
 | Clearing stated requirements | Mirror the guideline's vocabulary; the highlight test |
+| Coherence | One project, told once: strings, figures, periods and people's credentials identical across the form, the attachments and anything published earlier |
 | Scope discipline | Don't open threads you'll have to defend — and where that stops, which is disclosure |
 | Winning the subjective criteria | The evidence stack that lets a lay reviewer score merit high without evaluating any science |
 | Writing for an intermediary | The body's own mandate is usually the hidden top criterion |
+| After the award | Milestone and progress reports: committed → achieved → evidence → variance, against the plan the funder holds |
 | The compliance interrogation | Questions to put to any guideline; the answers vary, the questions don't |
 | Failure modes | Deemed withdrawal, no appeal, thin feedback, resubmission as a designed process |
-| Operating modes | Draft / rewrite / check |
+| Operating modes | Draft / rewrite / check / report |
 
 ## The phrasebook
 
@@ -43,11 +45,11 @@ From which the governing principle: **never ask a non-specialist to judge the sc
 
 It exists because most of the work of reading a funding guideline is pattern-matching against a genre you have seen before. Knowing that "incorporated under" and "registered under" are different tests, that an expenditure bar and a concurrent-submission bar are different bars, or that a benefit criterion, a geographic work requirement, an asset lock-in and a public-benefit test are four separate obligations, is the difference between a clean application and one that fails on something nobody scored.
 
-Eighteen sections: the shared criterion vocabulary, scoring instruments and hurdle clauses, eligibility, benefit-to-the-jurisdiction, matching and in-kind, IP, deliverables language, double-funding, duration and disallowables, related parties and procurement, declarations, audit, format and language, process and finality, lay-accessibility requirements, what published oversight reviews find, how to read the absences, and currency.
+Nineteen sections: the shared criterion vocabulary, scoring instruments and hurdle clauses, eligibility, benefit-to-the-jurisdiction, matching and in-kind, IP, deliverables language, double-funding, duration, disallowables and how the money is paid, related parties, procurement and open selection, declarations, reporting and audit, format, language and portal forms, process, finality and publication, lay-accessibility requirements, what published oversight reviews find, how to read the absences, definition-of-activity clauses, and currency.
 
 Same discipline as the skill: no scheme names, no bodies, no jurisdiction, no dates, no live figures. Quoted phrasings are anonymised examples of *forms of words*, with jurisdiction-specific nouns replaced by bracketed generics. Where something is inferred rather than published — most of what can be said about writing for lay reviewers — it carries an explicit status note. Nothing in it should ever be quoted into an application; the current guideline is the only authority.
 
-It was distilled from sourced research on around fifteen schemes in a single jurisdiction: published criteria and weightings, vetting-committee compositions, the recurring compliance spine, format conventions, and public audit findings on how these processes fail. That source research is deliberately not published here. Within a year of compiling it, several of the schemes it covered had closed to new applications, been renamed, or been moved under a different body — which is the argument for shipping the patterns and not the particulars.
+It was distilled from sourced research on around fifteen schemes in a single jurisdiction: published criteria and weightings, vetting-committee compositions, the recurring compliance spine, format conventions, and public audit findings on how these processes fail. It has since been extended from use on a small number of real applications and reports. Entries that rest on that use, and not on published rules, say so in their status notes. That source research is deliberately not published here. Within a year of compiling it, several of the schemes it covered had closed to new applications, been renamed, or been moved under a different body — which is the argument for shipping the patterns and not the particulars.
 
 ## Install
 
@@ -75,7 +77,7 @@ The skill will not inflate technical complexity to deter scrutiny, and will not 
 
 ## Contributing
 
-The parts most likely to need work from real use are the intermediary section, which is written from how these bodies are structurally accountable rather than from experience of dealing with them, and the compliance interrogation, which will grow as new disclosure regimes appear. Issues and PRs welcome.
+The parts most likely to need work from real use are the intermediary section, which is written mostly from how these bodies are structurally accountable; the coherence and after-the-award sections, which rest on a small number of filings to two bodies; and the compliance interrogation, which will grow as new disclosure regimes appear. Issues and PRs welcome.
 
 ## License
 

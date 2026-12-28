@@ -1,6 +1,6 @@
 ---
 name: public-funding-applications
-description: Writes, rewrites and compliance-checks applications for public or publicly-accountable funding — government departments, statutory bodies, and the quasi-government intermediaries that administer public money (science parks, productivity councils, incubators, R&D centres, trade and development bodies, industry associations, arts and film councils, public trusts and corporate foundations). Use whenever the user is drafting or revising any part of a grant application, funding proposal, tender narrative or programme submission; when they mention a funding guideline, vetting committee, assessment panel, secretariat or assessment criteria; when they need technical content to score well with non-technical reviewers; or when they want a draft audited against a guideline. Use it even when the user never names the scheme or the body.
+description: Writes, rewrites and compliance-checks applications for public or publicly-accountable funding — government departments, statutory bodies, and the quasi-government intermediaries that administer public money (science parks, productivity councils, incubators, R&D centres, trade and development bodies, industry associations, arts and film councils, public trusts and corporate foundations). Use whenever the user is drafting or revising any part of a grant application, funding proposal, tender narrative or programme submission, or a milestone or progress report on an awarded project; when they mention a funding guideline, vetting committee, assessment panel, secretariat or assessment criteria; when they need technical content to score well with non-technical reviewers; or when they want a draft audited against a guideline. Use it even when the user never names the scheme or the body.
 ---
 
 # Public funding applications
@@ -43,7 +43,9 @@ Write down the reconstructed rubric explicitly and tell the user it is inferred,
 
 Before drafting, build a table with one row per requirement: the guideline's **own wording**, the section that will satisfy it, and the evidence annex that proves it. Cover eligibility gates, scored criteria, declarations, format rules, and deadlines.
 
-This register is the spine of all three operating modes. It is also the only defence against the genre's worst property: you will usually not learn enough from a rejection to fix it.
+This register is the spine of every operating mode. It is also the only defence against the genre's worst property: you will usually not learn enough from a rejection to fix it.
+
+**If the form is an online portal, the portal is the form.** Capture it from the live system before drafting — every label verbatim, and with it the things no guideline states: the unit each number is entered in, each field's character limit, the fields that appear only when a box is ticked, the fields that are pre-filled or read-only, and anything the portal generates from another answer. Portal field numbers often differ from the paper form's and the guideline's. Key the register to the portal's, because that is where the text will be pasted. `references/requirement-wordings.md` §13.4 lists the recurring constraints.
 
 ## The core method: two registers, stacked
 
@@ -99,13 +101,36 @@ Three rules:
 - **Never make a compliance claim depend on understanding the technology.** "Our architecture is inherently compliant because of X" fails. Compliance claims must resolve to checkable facts: dates, counts, document references, third-party certifications.
 - **Apply the highlight test.** Could a reviewer with no technical background find one sentence, highlight it, and write "met" with no further reading? If they would need to synthesise across paragraphs, infer, or take your word for it, rewrite.
 
+## Coherence — one project, told once
+
+The register checks each requirement on its own. It does not catch the commoner failure in a multi-part form: four answers and six attachments that each describe a slightly different project. Reviewers in this genre check by laying documents side by side. A mismatch reads as carelessness or as misstatement, and they have no way to tell which.
+
+Before anything is submitted, take every fact that appears in more than one place through one check:
+
+- **Strings.** Organisation name, project title, position title, workplace address — identical, character for character, across the form, every attachment, and anything published earlier.
+- **Figures.** One set of numbers across form, business plan, budget, contract and presentation. Two revenue models in front of one panel cost a reconciliation in the room.
+- **Periods.** Project period = the sum of the work-plan periods = the period in any contract or lease offered as evidence.
+- **Containment.** Where the form asks for both the organisation's wider programme and this project's work, the wider one visibly contains this one and is larger than it. Where it asks for both duties and a work plan, every task traces to a duty and every duty appears in the plan.
+- **Narrative against attachment.** The text may not say more than the attached document shows. Word every claim about a named person as their CV or certificate words it, and if the document carries a different form of their name, link the two in the text. An employer, a title or an authorship position stated more generously in the narrative than in the annex is the gap a reviewer finds fastest.
+
+Five things that break coherence without anyone writing a wrong sentence:
+
+- **Documents in a former name.** Attach the linking document — the certificate of change of name beside the certificate of incorporation — or the reviewer is looking at two entities.
+- **Dated evidence expires.** Registration certificates lapse, payroll proof is often required to be issued within a stated window of the application, an advertisement may have to fall within a stated period before it. Find the shortest-lived attachment and schedule submission around it.
+- **Anything published before the application is already part of it.** An advertisement, a call for quotations, a public listing — once out, its wording is fixed and the application is read against it. Requirements listed there become tests the selected candidate or supplier must visibly pass, so write examples as examples and not as a closed list. Capture the listing as the public saw it, with its date, before it is taken down.
+- **Sibling applications are read together.** Two applications from one organisation usually reach the same officers. The sections describing the organisation and its overall programme should be identical word for word, and the scope of each project divided explicitly so that neither appears to claim the other's work.
+- **A named person's expertise has an edge.** When the form asks how a supervisor or project lead will direct work whose method lies outside their training, say how the work is divided — who sets the question and the success threshold, who owns the data and the baseline, who brings the method. Schemes fund people precisely to bring a capability the applicant lacks, and guidance does not require superiority. A claim of expertise the lead does not have fails the first time the funded person is interviewed alone.
+
 ## Scope discipline
 
-Answer the question asked, at the altitude asked. Three habits open threads you then have to defend:
+Answer the question asked, at the altitude asked. Four habits open threads you then have to defend:
 
 - **Rejected alternatives.** Describing approaches you considered and discarded invites "why not that one instead?" State the chosen approach and why it works. Comparison belongs in the innovation section against *external* prior art, not internal options.
 - **Hedged future scope.** "We may also explore…" creates scope ambiguity, weakens the deliverables, and causes variation requests later. Deliverables should be concrete and measurable, with parameters indicative of function and performance — near-universal phrasing across this genre.
 - **Unprompted risk narration.** Put required risk and contingency content exactly where the form asks, at the depth asked. Do not seed it through the technical narrative.
+- **Describing where a fact was asked for.** A field that asks for a fact gets the fact. A workplace field gets the address, not an account of the office.
+
+**Keep a reserve list.** What is cut on these grounds is not thrown away. Reconciliations between figures, tooling detail, the history behind a number: list each with the answer you would give, for the presentation, the clarification round or the site visit. The document stays clean and the answer is ready when it is asked for.
 
 **Where this stops.** This is about not volunteering *irrelevant* material. It is never about withholding what a scheme requires you to disclose, and in this genre that regime is broad and is itself frequently scored — related-party and procurement relationships, beneficial ownership up to ultimate parent, other funding applied for or held, concurrent workload of named staff, conflicts with nominated assessors, use of AI, regulatory and data-protection compliance. Under-disclosure is the higher-risk failure by a wide margin: it can void an application outright, and it surfaces at audit rather than at assessment. Treat every required disclosure as a persuasive document, written fully and well, not as a form to minimise.
 
@@ -132,7 +157,33 @@ Most applications in this genre do not go to a government department. They go to
 - **Less is published, so infer more and say that you inferred.** Criteria, weightings and panel composition are often not published at all. Reconstruct the rubric from the form and the funded-project list as in Step 1, and flag the reconstruction to the user as an assumption to verify.
 - **The process is more often a pitch than a paper.** Intermediaries frequently add interviews, presentation sessions and due-diligence rounds. Write so the claim layer survives being spoken aloud and questioned, and prepare the specification layer as answers rather than as text to be read out.
 
+**Decide, justify, and ask only what changes a figure.** Intermediaries tend to read a submission as a whole — a judgement of confidence, not a line audit — and their officers often answer a procedural question with "submit it and we will say if it does not work". Where the form is ambiguous about an evidence format, a period boundary or how to classify a cost, choose a defensible reading and state its basis in the text. Take a question to the officer only when the answer changes a reported figure or an eligibility answer. This is practice, not a published rule: tell the user which readings you chose, so they can overrule one.
+
 Everything downstream is still government-grade: funding agreements, milestone reporting, audited accounts, procurement and probity rules, and permanent record-keeping. Write the application knowing it becomes a compliance document.
+
+## After the award — reporting against the plan
+
+Milestone and progress reports are read by the same kind of reviewer, for the same file note, with one difference: the rubric is now your own application. You are assessed against what you committed, not against what you would prefer to say today.
+
+**The application is the baseline.** Every figure, date, headcount and deliverable in it is read again at each report. A loose figure at application — capital described as paid in that was not, a client count that was a hope — comes back as a variance to explain in writing, under a declaration. This is the practical reason to prefer the smallest true number when applying.
+
+**Report against the plan the funder holds.** Plans are revised between filing and award, for a panel or at an officer's request, and the version in the funder's system is the one that counts. Capture it verbatim from the reporting form before writing a word. Do not work from the applicant's own copy of the application.
+
+**One block per commitment: committed → achieved → evidence → variance.**
+
+- **Answer under the plan's own wording.** If the plan lists three things, the answer has three numbered parts carrying those phrases. This is the highlight test again.
+- **Set the measured result against the committed target, in the same unit.** Give the baseline, the result, and whether a gain is in percentage points or relative: "Accuracy on the held-out test set rose from 61% to 74%, a gain of 13 percentage points against a planned 5."
+- **Report what was found that was not planned,** an unflattering baseline included. A low starting figure plainly stated is what makes the improvement credible.
+- **Never leave a variance field empty.** Where there is none, say so in words that match the plan: "None. Completed as planned within the period." "None. No filing was planned for this period."
+- **Give a variance its cause, its dependency and its new period.** With those it reads as a plan. Without them it reads as a miss.
+
+**State the basis of every money figure.** Earned, invoiced and received are three numbers. If revenue is earned and not yet invoiced, say so, say how it was estimated and when the exact figure will be known, and undertake to confirm it in the next report. Figures that feed each other across sections — funding, opening cash, revenue, closing balance against the bank statement — must reconcile, and where a reader would not see how, one sentence says how.
+
+**When the named evidence does not exist, supply the nearest thing and say why.** Reporting forms name the evidence they expect: invoices, statutory contribution statements, a signed agreement. If the named document legitimately does not exist, upload the closest substitute and state in one sentence why the named one does not apply. An unexplained gap reads as an unmet requirement.
+
+**Make the evidence for the claim.** One short document per claim — a benchmark description, a results summary, a release note — named for the form section it supports, serves the reviewer better than raw exports. Check every figure in it against the report text.
+
+**Notify material changes before the report, not in it.** A change of name, address, shareholding or key staff usually carries its own duty of prompt notice. Raise it with the officer first, then report on the corrected record.
 
 ## The compliance interrogation
 
@@ -141,14 +192,17 @@ Ask these of any guideline, whoever issues it. The answers vary; the questions d
 **`references/requirement-wordings.md`** is a phrasebook for the answers: the recurring clause types, the wordings each takes, and what each variant obligates. Read it when a clause is unfamiliar, or when two requirements look alike and you need to know which one you are under — incorporated versus registered, an expenditure bar versus a concurrent-submission bar, a scored benefit criterion versus a geographic work requirement. It names no scheme, body or jurisdiction and carries no live figures; it is there to help you read a guideline, never to substitute for one.
 
 - **Eligibility of the applicant.** What legal form exactly — incorporated locally, merely registered, non-profit, an institution on a named list? Are listed companies, subsidiaries, or publicly subvented bodies excluded? Is there a local-operations or local-presence test, and what evidence does it name? *(Failure to evidence genuine local operations is one of the few rejection reasons bodies in this genre actually publish.)*
+- **What counts as the funded activity.** Research and innovation schemes define the activity they fund and list what is not it: market research, feasibility studies, quality control, routine testing and data collection, and sales promotion are standard exclusions. The definition is a vocabulary rule for every box it governs. Customer counts, revenue and market size placed in a research box read as an excluded activity, and each task must be written as an investigation whose outcome is not known in advance and which ends in a measured result. *(Phrasebook §18.)*
 - **Benefit to the jurisdiction.** Is it a scored criterion, a geographic work requirement (a minimum share of work performed locally), an asset lock-in, a local-personnel requirement, or a public-benefit test that excludes benefit to a single private firm? These are different obligations; do not conflate them.
 - **Money in.** Matching cash, in-kind contribution, third-party sponsorship, staged ratios? What counts as in-kind and what is expressly excluded — discounts, internal manpower, consultancy and the time-cost of owned equipment are commonly disallowed.
+- **Money out.** Paid in advance, by milestone, or reimbursed in arrears once a report is accepted? How many months of cost does the applicant carry first? Is there a single condition whose breach voids the whole reimbursement and not only the shortfall? Is any of the support tied to an equity or convertible instrument? Settle these before deciding to apply. They are cash-flow questions, not drafting ones.
 - **Intellectual property.** Who owns arising IP, what licence does the funder take, what happens to background third-party IP, and is IP arrangement itself scored? Where it is scored, write it as an argument, not a clause.
 - **No double funding.** Does the bar cover the same *expenditure*, or the same *proposal* submitted concurrently elsewhere? These are very different, and the stricter form catches applicants by surprise.
 - **Duration and budget structure.** Project ceiling, extension rules, mandatory cost categories, overhead cap, and the allowable/disallowable expenditure lists. Unspecified items — miscellaneous, sundry, contingency — are commonly rejected outright. Benchmark manpower rates and say what you benchmarked against; unexplained salary variation is a standing audit finding.
-- **Related parties and procurement.** Restrictions on engaging associates, relatives, shareholders or connected suppliers; remuneration of shareholders and directors; quotation and tender thresholds; required probity and anti-collusion clauses. This block is where post-award trouble concentrates.
+- **Related parties and procurement.** Restrictions on engaging associates, relatives, shareholders or connected suppliers; remuneration of shareholders and directors; quotation and tender thresholds; required probity and anti-collusion clauses. This block is where post-award trouble concentrates. Where the scheme funds a post, ask what process must come before the application — an open advertisement, a completed selection, conflict declarations by those selecting — and keep the record as it happens: every application received, and for each candidate not selected a reason tied to the advertised requirements, in words the funder could read.
 - **Declarations.** Beneficial ownership, conflicts of interest, other applications and grants, concurrent workload, lobbying bars (contacting committee members can void an application), regulatory and national-security compliance, data protection, and disclosure of AI use.
-- **Form and language.** Word and page limits, font and margin rules, required annexes, language options and which version prevails, and any required visual summary.
+- **Confidentiality.** Is information from approved applications published? Will the body sign a non-disclosure agreement? If the first is yes or the second is no, write every title, summary and task description as public text and keep trade secrets out of the application.
+- **Form and language.** Word and page limits, font and margin rules, required annexes, language options and which version prevails, and any required visual summary. On a portal: entry units, character limits, conditional fields, and what the system generates or locks.
 
 ## Failure modes with nothing to do with quality
 
@@ -157,6 +211,8 @@ Build these into the workflow, not just the document. They lose fundable applica
 - **Deemed withdrawal on silence** — an unanswered clarification, or panel comments not addressed in time.
 - **Late-discovered eligibility gates** — found after drafting, when nothing can be done.
 - **Unfilled optional fields** that were scored anyway.
+- **Stale or mismatched attachments** — an expired certificate, payroll proof outside its window, a title that differs between advertisement and contract.
+- **Portal losses** — text that was never saved, an upload that did not persist, rows that a change of dates deleted. The saved draft is read back against the source before it is submitted.
 - **No appeal.** Most bodies in this genre make the decision final. Assume you get one attempt.
 - **Thin rejection feedback**, which is the norm, so plan resubmission as the recourse and treat getting the register right the first time as the real defence.
 - **Resubmission is a designed process, not a resend.** Where permitted it usually requires substantial revision, explicit response to the stated rejection reasons, new evidence, and often a written statement of what changed. Inadequately revised resubmissions are commonly returned unprocessed.
@@ -168,6 +224,10 @@ Build these into the workflow, not just the document. They lose fundable applica
 **Rewrite.** Read the existing draft against the register before changing a word. Report what is missing, what is under-weighted for its rubric share, what fails the highlight test, and where the claim and specification layers have drifted apart. Then rewrite, preserving the applicant's factual content exactly — never introduce a fact, figure, date or credential the user has not supplied. Mark any gap needing a fact you do not have as `[NEEDS: …]` and ask.
 
 **Check.** Produce a table: requirement (guideline's wording) | where addressed | verdict (met / arguable / not addressed) | what would make it unarguable. Sort by risk: hurdles and eligibility gates first, then declarations, then scored criteria by weight. Be blunt about "arguable" — that is the category that loses applications, and the applicant cannot learn it from a rejection letter.
+
+**Report.** The plan the funder holds → one block per commitment (committed, achieved, evidence, variance) → evidence documents named for their sections → figures reconciled across sections → reserve list for the assessment meeting. See *After the award*.
+
+**In every mode, what is handed over is final.** Text to paste, files to upload and slides to present carry no `[NEEDS: …]`, no bracketed placeholder and no working note. Where a fact is unconfirmed, reword to what is established or drop the point, and put the question to the user separately. Portal fields rarely render formatting, so paste-ready text is plain text. Ask the user to re-open the saved form and compare it with the source, and to confirm that each upload is listed.
 
 ## Two things this skill will not do
 
