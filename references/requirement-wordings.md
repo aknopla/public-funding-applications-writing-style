@@ -269,6 +269,21 @@ Where published, these are detailed and closely similar across bodies. A represe
 
 Oversight reviews have identified "large variations in the monthly salaries of similar proposed project posts" with no guidance on what is reasonable. Consequence for the applicant: salary levels are a live scrutiny point, and an unexplained rate invites a clarification round. State what each rate is benchmarked against.
 
+### 9.6 How the money is paid
+
+Rarely scored, and often what decides whether the applicant can afford the award. The reimbursement form, in the wording it takes:
+
+> funding "will be provided to the applicant [organisation] on a reimbursement basis after acceptance of the progress report by [the administering body]"
+> the allowance "shall be paid in full" to the funded person and "shall not, in whole or in part, be retained by the applicant [organisation] for whatever reasons"
+> funding "shall only cover the [project] period stipulated in the approved application"
+> "Approved applications will be revoked if [applicants] cannot provide documentary proof that" a mandatory payment "has been disbursed" — in which case **nothing** for that post is reimbursed, not only the missing part
+
+Read together: the applicant pays first and in full, on a schedule that does not depend on when the funder pays; carries the cost for a reporting period plus the time taken to accept the report; and can lose the whole reimbursement on one evidenced-payment condition. Where such a condition exists, run that payment as its own payroll or ledger line from the first day, so that the proof exists when it is asked for.
+
+Other forms: a fixed sum on passing each milestone; advance instalments with a final tranche held until audited accounts are accepted.
+
+One further form to ask about, because it is not always in the guideline: support **tied to an equity or convertible instrument** at a later stage of a programme. Read the instrument before treating the money as a grant.
+
 ---
 
 ## 10. Related-party and procurement clauses
@@ -298,6 +313,23 @@ Tiered by value, escalating through: no written quotation required → two quota
 
 Where a jurisdiction has an anti-corruption agency, it commonly publishes a **grantee's integrity and accountability guidebook** that multiple schemes cite by reference. Where a guideline points to such a document, it is incorporated into your obligations. Find it and read it.
 
+### 10.4 Open selection for a funded post
+
+Where a scheme funds a named person's salary, how that person was chosen is itself regulated:
+
+> the engagement "shall go through an open process (e.g. to advertise the position via mass media, online platform, etc.) to ensure fairness"
+> the applicant should select the person "by an open and fair process, without prejudice to any candidates, **before submission**" of the application
+> "the proprietor, partner, shareholder or management of the applicant [organisation] **or their relatives** are not eligible"
+> those involved in selecting declare that "they have no actual or potential conflict of interest", or take no part
+
+— with the advertisement itself a required attachment.
+
+What this obligates is a record made at the time, not rebuilt afterwards: the advertisement as the public saw it, with platform and posting date, captured before the listing is taken down; every application received, those screened out on the first day included; who selected and their declarations; and per interviewed candidate the dates and the reason for selecting or not selecting, tied to the advertised requirements and written so the funder could read it.
+
+Two consequences for the advertisement. Its position title is the string the application and the employment contract must repeat exactly. And its stated requirements become a test the selected person is checked against: a list of acceptable fields written as examples but published without "such as" is a closed list.
+
+*Status: the selection, relatives and conflict wordings are published. The contents of the record, and any window between advertisement and submission, come from intermediaries' briefing advice, which differs between sibling schemes. Check which scheme's rule you are under.*
+
 ---
 
 ## 11. Declarations
@@ -312,6 +344,8 @@ Where a jurisdiction has an anti-corruption agency, it commonly publishes a **gr
 - **Use of AI** — recent, and expect it to spread. The fullest published form requires disclosure of "models / systems / tools being / to be used, purpose of usage, how and the extent of such AI usage."
 - **Data collection and management** — typically four components: collection and consent procedures, data security, sharing controls, and compliance with the applicable data-protection statute.
 - **Ethics and other approvals** as a dedicated form part, with discipline-specific add-ons (sample size and power estimates; a separate trial protocol).
+- **Truth and currency** — that everything submitted is true and current at the date of application, sometimes with misstatement tied to a named criminal statute, and usually with a continuing duty to notify changes promptly. Under this declaration a traction figure has to be provable, and a change of name, address or shareholding has to be notified when it happens, not at the next report.
+- **No other employment subsidy** for the same post, and no concurrent salary from another project of the same funder — the personnel form of the double-funding bar (§8).
 
 ### 11.2 The lobbying bar
 
@@ -346,6 +380,12 @@ Common attached rules: **accrual basis**; a defined account set (statement of in
 Some schemes require audited accounts only above a grant threshold, accepting project reports and receipts below it.
 
 Deliverable sets beyond the report itself commonly include presentation slides, progress reports, a final report, audited accounts, and dissemination through publications or events.
+
+**Milestone reports are commonly a plan-versus-actual form.** Each section carries three blocks: the **original plan**, pre-filled by the body and read-only; a **revised plan**, which only the body's officer can change; and the **actual** with a **reason for variance**, which is what the reporter writes. Sections typically run product or R&D progress → business progress (activities, partners, clients, revenue) → corporate progress (IP filings, awards, headcount, organisation chart, shareholding, funding raised) → cash flow. Each has an attachment prompt naming the evidence expected: technical documents proving the claimed outcome, statutory contribution statements for every month of the period, the latest annual return, the bank statement for the final month so the reported balance can be checked against management accounts. A short presentation to an assessment meeting usually accompanies the form. How to write into it: `SKILL.md`, *After the award*.
+
+Counted terms carry the body's own definition. "Headcount" may mean staff stationed at the supported premises, not everyone employed. Count by the body's definition.
+
+*Status: from reporting forms seen in use. These forms sit behind a login and are generally not published.*
 
 ---
 
@@ -397,6 +437,22 @@ Incubator and business-plan forms mandate components rather than criteria — ty
 - **Bilingual within one application** — rarer, easily missed, and expensive to discover late: key elements must be articulated in **both** languages, not either.
 - **A prevailing-version clause** — where versions conflict, one named language governs. Which one determines where translation risk sits.
 - **Language may simply not be specified**, particularly by intermediaries. Ask.
+
+### 13.4 Portal forms
+
+Online submission adds constraints that no guideline lists. The recurring ones:
+
+- **Units fixed by the field** — amounts entered in thousands; dates accepted only from a picker.
+- **Character limits on some fields and none on others.** A validation step at submission may apply limits the fields do not show.
+- **Conditional fields** that appear only when a box is ticked or "yes" is chosen, usually a table asking for reference numbers and dates.
+- **Profile fields** pre-filled from an organisation record that only a designated account holder can change, and which go stale — an expired registration date is the usual one.
+- **Generated structure.** Work-plan rows created from the project dates, one per reporting period, with their own dates locked. Changing the project dates afterwards can delete rows and their text, so fix the dates first. Where the portal does month arithmetic, start on the first of a month.
+- **Attachment metadata.** Each upload asks for a type from a fixed list, the form section and paragraph it supports, a title (sometimes locked to the file name) and a description. Name the file for the reviewer before uploading, and use the description as the evidence locator.
+- **Plain text only.** Formatting pasted into a field is lost or shown as markup.
+- **A signed hard copy,** often with an identity document, to follow by post within a stated number of working days of the online submission.
+- **Numbering that differs** from the paper form and the guideline.
+
+*Status: from portals seen in use, not from published rules. Check each point on the live system.*
 
 ---
 
@@ -456,6 +512,14 @@ A related warning worth recognising: guidance against **"breaking awards into is
 ### 14.5 Processing times
 
 Published oversight findings put combined processing at roughly **five to nine months** from submission to decision for research schemes, with the review noting that long processing "might dampen the interest of researchers, discourage support of the industry, delay the commercialisation of deliverables". Plan the applicant's cash flow and project start date against the slow end.
+
+### 14.6 Publication and confidentiality
+
+- **Information from approved applications is published** on the fund's website. Some forms say so only in a note beside the declaration, and do not say how much is published.
+- **Consent clauses** let the body use and disclose the application's contents to process and monitor it, ask for further records such as attendance records, and visit and interview the applicant and the funded staff during the project.
+- **Intermediaries may decline to sign a non-disclosure agreement** as a matter of policy.
+
+Consequence: write titles, summaries and task descriptions as public text, and keep trade secrets out of the application instead of relying on confidentiality. *Status: the first two are published in forms and guidelines; the third is practice.*
 
 ---
 
@@ -530,7 +594,44 @@ What a guideline does **not** say is evidence too.
 
 ---
 
-## 18. Currency
+## 18. Definition-of-activity clauses — what the money may fund
+
+Research and innovation schemes define the activity they fund, and the definition governs the vocabulary of every box that describes the work.
+
+**The positive definition** typically has three limbs:
+
+> "an activity in the fields of natural or applied science to extend knowledge"
+> "an original and planned investigation carried on with the prospect of gaining new scientific or technical knowledge and understanding"
+> "the application of research findings or other knowledge to a plan or design for producing or introducing new or substantially improved materials, devices, products, processes, systems or services before they are commercially produced or used"
+
+**The test that sits over it:**
+
+> any activity which does not directly contribute to an advance in science or technology "through the resolution of scientific or technological uncertainty" is not an R&D activity
+
+**The exclusion list**, stated to be "by no means exhaustive":
+
+> "any efficiency survey, feasibility study, management study, market research or sales promotion"
+> the application of publicly available findings "with an anticipated outcome and without any scientific or technological uncertainty"
+> work on "the non-scientific or non-technological aspect" of a product, process or service
+> "quality control" · "routine testing" · "routine data collection" · "routine, cosmetic or stylistic modifications"
+> "market survey for the purpose of ascertaining the needs of customers where no systematic, investigative or experimental activity is involved"
+> "production and distribution of goods and services"
+
+A companion clause usually requires that the funded person's duties "primarily consist of" the defined activity, performed in the jurisdiction.
+
+**What this obligates in the writing.**
+
+- **Commercial facts stay out of the work boxes.** Customer counts, revenue and market size in a box that asks for the need for R&D read as sales promotion or market research. They belong in a commercialisation section if the form has one, and nowhere if it does not.
+- **Every duty or task is an investigation**: an outcome that is not known in advance, and a number measured at the end.
+- **Verbs carry the classification.** *Survey, review, monitor, assess, explore, gather requirements, collect data, benchmark the competition* place a task inside the exclusion list. *Derive, determine, quantify, characterise, establish the threshold, validate prospectively, determine the conditions under which the method fails* place it inside the definition. This is a test of the work and not a rewording trick: if a task cannot honestly take the second kind of verb, it is not fundable under this clause.
+- **Nothing operational** in a duty list: maintenance, customer support, report preparation.
+- **The wider programme contains the project.** Where the form asks for the organisation's R&D and for this post's duties, the first is larger and visibly includes the second.
+
+*Status: the definition, the uncertainty test and the exclusions are published wording. The writing consequences are inferred from them.*
+
+---
+
+## 19. Currency
 
 Everything in this file is a **form of words**, not a fact about any live scheme. Schemes are revised, merged, renamed and closed continuously; guidelines carry revision dates and many reserve the administering body's discretion to revise criteria and weightings at any time. Within a single year of compiling the underlying research, several of the schemes it drew on had closed to new applications, been restructured under a new body, or been renamed.
 
