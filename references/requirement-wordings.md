@@ -205,6 +205,10 @@ The consistent demand is a **parameter**, not a description. "An improved proces
 
 This is also the clause that makes hedged future scope costly — see `SKILL.md`, *Scope discipline*.
 
+**Milestone grids.** Staged and incubation schemes commonly collect the plan as a grid: a fixed number of periods, each with the same assessment items — typically corporate development, product and technology development, business development, financial, and an optional line for awards or patents — and in each cell an estimated spending figure and a target. The accompanying note usually says that targets must be quantifiable, that approved targets become the indicators reviewed at each milestone assessment, and that each instalment depends on them. A guide may say which item an overlapping measure belongs under: sales volume under business development and revenue under financial, for instance. How to write into it: `SKILL.md`, *The milestone plan*.
+
+*Status: the grid is from a form seen in use and its user guide. Such forms sit behind a login.*
+
 ---
 
 ## 8. No-double-funding clauses — two very different bars
@@ -451,6 +455,11 @@ Online submission adds constraints that no guideline lists. The recurring ones:
 - **Plain text only.** Formatting pasted into a field is lost or shown as markup.
 - **A signed hard copy,** often with an identity document, to follow by post within a stated number of working days of the online submission.
 - **Numbering that differs** from the paper form and the guideline.
+- **Word counters.** Some boxes are capped by words, not characters, with a live count. How a word is counted is the portal's own rule: commonly a run of characters between spaces, so a hyphenated term counts once. Typing stops at the cap, and pasted text beyond it is cut without a message. Write to the portal's count, not the word processor's.
+- **Requirements stated only in a label.** An upload's label may carry a content rule — a language, a file format, a component the document must include — that appears nowhere else.
+- **Checks on the page's button.** Moving to the next page can run checks that no field marker shows: totals, required uploads, at least one row in a table. Some pages store nothing until that step succeeds.
+- **Edit forms that ask for more than the add form.** A saved record may be changeable only after supplying something the add form never asked for. Treat the first save of a record as final, and get its text right before saving.
+- **A partial summary.** The review page, or a saved copy of it, may clip long text boxes and leave out ticks, uploads and sub-records. Keep the source text as the record.
 
 *Status: from portals seen in use, not from published rules. Check each point on the live system.*
 
@@ -519,7 +528,7 @@ Published oversight findings put combined processing at roughly **five to nine m
 - **Consent clauses** let the body use and disclose the application's contents to process and monitor it, ask for further records such as attendance records, and visit and interview the applicant and the funded staff during the project.
 - **Intermediaries may decline to sign a non-disclosure agreement** as a matter of policy.
 
-Consequence: write titles, summaries and task descriptions as public text, and keep trade secrets out of the application instead of relying on confidentiality. *Status: the first two are published in forms and guidelines; the third is practice.*
+Consequence: write titles, summaries and task descriptions as public text, and keep trade secrets out of the application instead of relying on confidentiality. How to show the research without them: `SKILL.md`, *Writing the specification layer*. *Status: the first two are published in forms and guidelines; the third is practice.*
 
 ---
 

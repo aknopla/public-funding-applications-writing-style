@@ -29,11 +29,13 @@ From which the governing principle: **never ask a non-specialist to judge the sc
 | Two registers, stacked | Claim → mechanism → specification → evidence, in one passage, so lay and specialist readers are both served |
 | Writing the plain layer | The so-what ladder, analogy discipline, sentence mechanics |
 | Writing the specification layer | Match the complexity of the subject — precision as the authority signal rather than density |
+| When the box is short | The same method in a 150- to 300-word portal box: the question's own labels, formal prose, one or two numbers, the field named once |
 | Clearing stated requirements | Mirror the guideline's vocabulary; the highlight test |
 | Coherence | One project, told once: strings, figures, periods and people's credentials identical across the form, the attachments and anything published earlier |
 | Scope discipline | Don't open threads you'll have to defend — and where that stops, which is disclosure |
 | Winning the subjective criteria | The evidence stack that lets a lay reviewer score merit high without evaluating any science |
 | Writing for an intermediary | The body's own mandate is usually the hidden top criterion |
+| The milestone plan | Targets that become payment conditions: deliverable first, acts within the applicant's control, measured against something external, with the proof named in advance |
 | After the award | Milestone and progress reports: committed → achieved → evidence → variance, against the plan the funder holds |
 | The compliance interrogation | Questions to put to any guideline; the answers vary, the questions don't |
 | Failure modes | Deemed withdrawal, no appeal, thin feedback, resubmission as a designed process |
@@ -77,7 +79,7 @@ The skill will not inflate technical complexity to deter scrutiny, and will not 
 
 ## Contributing
 
-The parts most likely to need work from real use are the intermediary section, which is written mostly from how these bodies are structurally accountable; the coherence and after-the-award sections, which rest on a small number of filings to two bodies; and the compliance interrogation, which will grow as new disclosure regimes appear. Issues and PRs welcome.
+The parts most likely to need work from real use are the intermediary section, which is written mostly from how these bodies are structurally accountable; the coherence and after-the-award sections, which rest on a small number of filings to two bodies; the short-box and milestone-plan sections, which rest on one application whose result is not yet known; and the compliance interrogation, which will grow as new disclosure regimes appear. Issues and PRs welcome.
 
 ## License
 
